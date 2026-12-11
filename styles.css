@@ -63,6 +63,7 @@ h2 em { color: var(--olive); }
 .venue-heading h2, .schedule-heading h2 { margin: 18px 0 24px; }
 .text-link { display: inline-flex; align-items: center; gap: 25px; margin-top: 18px; padding-bottom: 10px; border-bottom: 1px solid #a6a87c; font-size: 10px; font-weight: 700; letter-spacing: .12em; }
 .text-link span { font-size: 16px; line-height: 1; }
+.map-link-icon { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
 .venue-card { min-height: 380px; padding: 65px 30px 45px; border: 1px solid #b9b99a; border-radius: 220px 220px 0 0; text-align: center; }
 .venue-card .eyebrow { margin-bottom: 24px; }
 .venue-date { margin-bottom: 26px; font: italic 22px var(--serif); }
