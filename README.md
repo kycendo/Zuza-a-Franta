@@ -8,4 +8,4 @@ Ukázková fotografie se načítá z Unsplash, písma z Google Fonts a vložená
 
 Jemné animace při posouvání, skrývání navigace při cestě dolů a přizpůsobení výšky úvodní sekce zajišťuje `script.js`. Při posouvání nahoru se navigace znovu zobrazí. Bez JavaScriptu a při zapnuté předvolbě omezení pohybu zůstává obsah i navigace viditelná.
 
-Na mobilu úvodní sekce počítá s maximální výškou zobrazení, aby fotografie neprosvítala pod ovládáním prohlížeče. Obsah přitom zůstává zarovnaný podle aktuálně viditelné výšky.
+Na mobilu úvodní sekce počítá s maximální výškou zobrazení. Pro dotykové prohlížeče na iOS má navíc přibližnou rezervu pod plovoucí spodní lištou; její výška se může mezi verzemi prohlížeče lišit. Obsah přitom zůstává zarovnaný podle aktuálně viditelné výšky.

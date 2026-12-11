@@ -135,7 +135,7 @@ h2 em { color: var(--olive); }
   .navigation a { font-size: 11px; }
   .header-link { display: none; }
   .hero { width: 100%; display: flex; flex-direction: column-reverse; }
-  .hero-copy { min-height: calc(100vh - var(--header-height, 76px)); min-height: calc(100lvh - var(--header-height, 76px)); padding: 60px 30px; }
+  .hero-copy { min-height: calc(100vh - var(--header-height, 76px) + var(--toolbar-cover, 0px)); min-height: calc(100lvh - var(--header-height, 76px) + var(--toolbar-cover, 0px)); padding: 60px 30px; padding-bottom: calc(60px + var(--toolbar-cover, 0px)); }
   .hero-copy::before { inset: 13px; }
   .hero-image { min-height: 0; height: 340px; }
   h1 { font-size: clamp(68px, 15vw, 88px); }
@@ -163,7 +163,13 @@ h2 em { color: var(--olive); }
 }
 @supports (height: 100lvh) and (height: 100dvh) {
   @media (max-width: 600px) {
-    .hero-copy { padding-bottom: calc(60px + 100lvh - 100dvh); }
+    .hero-copy { padding-bottom: calc(60px + 100lvh - 100dvh + var(--toolbar-cover, 0px)); }
+  }
+}
+@supports (-webkit-touch-callout: none) {
+  @media (max-width: 600px) and (hover: none) and (pointer: coarse) {
+    /* Safari can show page content beneath its floating bottom toolbar. */
+    .hero-copy { --toolbar-cover: 64px; }
   }
 }
 @media (prefers-reduced-motion: reduce) {
