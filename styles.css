@@ -11,7 +11,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
 a { color: inherit; text-decoration: none; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
@@ -20,7 +20,8 @@ h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 em { font-weight: 400; }
 
-.site-header { position: sticky; top: 0; z-index: 10; min-height: 88px; padding: 0 max(5%, calc((100% - 1380px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--paper); border-bottom: 1px solid var(--line); will-change: transform; }
+.site-header { position: sticky; top: 0; z-index: 10; min-height: 88px; padding: 0 max(5%, calc((100% - 1380px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--paper); border-bottom: 1px solid var(--line); transition: transform .3s ease; }
+.site-header.is-hidden { transform: translateY(-100%); }
 .brand { color: var(--olive-deep); font: 400 30px/1 var(--serif); letter-spacing: .04em; white-space: nowrap; }
 .brand span { font-size: .75em; font-style: italic; }
 .navigation { display: flex; gap: 36px; }
@@ -29,6 +30,7 @@ em { font-weight: 400; }
 .header-link { border-bottom: 1px solid #a6a87c; padding-bottom: 8px; }
 .header-link span { margin-left: 12px; }
 
+#uvod { scroll-margin-top: var(--header-height, 88px); }
 .hero { width: min(1380px, 94%); min-height: 650px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; background: var(--olive); }
 .hero-image { min-height: 650px; overflow: hidden; }
 .hero-image img { height: 100%; object-fit: cover; object-position: center; }
@@ -127,7 +129,6 @@ h2 em { color: var(--olive); }
   .detail-card + .detail-card { padding-left: 20px; }
 }
 @media (max-width: 600px) {
-  html { scroll-padding-top: 130px; }
   .site-header { min-height: 76px; flex-wrap: wrap; gap: 14px; padding: 18px 5%; }
   .brand { font-size: 27px; }
   .navigation { gap: 13px; }
@@ -162,5 +163,6 @@ h2 em { color: var(--olive); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .site-header { transition: none; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
 }
