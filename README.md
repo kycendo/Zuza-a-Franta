@@ -7,3 +7,5 @@ Jména, datum, čas, místo a informace pro hosty vycházejí z dodaného svateb
 Ukázková fotografie se načítá z Unsplash, písma z Google Fonts a vložená mapa z Google Maps, takže pro jejich zobrazení je potřeba připojení k internetu. Mapa používá vyhledávání podle názvu a nepotřebuje API klíč; před sdílením ověřte, že ukazuje správné místo. Fotku můžete nahradit vlastní.
 
 Jemné animace při posouvání, skrývání navigace při cestě dolů a přizpůsobení výšky úvodní sekce zajišťuje `script.js`. Při posouvání nahoru se navigace znovu zobrazí. Bez JavaScriptu a při zapnuté předvolbě omezení pohybu zůstává obsah i navigace viditelná.
+
+Na mobilu úvodní sekce počítá s maximální výškou zobrazení, aby fotografie neprosvítala pod ovládáním prohlížeče. Obsah přitom zůstává zarovnaný podle aktuálně viditelné výšky.
