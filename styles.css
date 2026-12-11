@@ -20,7 +20,7 @@ h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 em { font-weight: 400; }
 
-.site-header { position: sticky; top: 0; z-index: 10; min-height: 88px; padding: 0 max(5%, calc((100% - 1380px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--paper); border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 10; min-height: 88px; padding: 0 max(5%, calc((100% - 1380px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--paper); border-bottom: 1px solid var(--line); will-change: transform; }
 .brand { color: var(--olive-deep); font: 400 30px/1 var(--serif); letter-spacing: .04em; white-space: nowrap; }
 .brand span { font-size: .75em; font-style: italic; }
 .navigation { display: flex; gap: 36px; }
@@ -134,7 +134,7 @@ h2 em { color: var(--olive); }
   .navigation a { font-size: 11px; }
   .header-link { display: none; }
   .hero { width: 100%; display: flex; flex-direction: column-reverse; }
-  .hero-copy { min-height: calc(100vh - var(--header-height, 76px)); min-height: calc(100svh - var(--header-height, 76px)); padding: 60px 30px; }
+  .hero-copy { min-height: calc(100vh - var(--header-height, 76px)); min-height: calc(100dvh - var(--header-height, 76px)); padding: 60px 30px; }
   .hero-copy::before { inset: 13px; }
   .hero-image { min-height: 0; height: 340px; }
   h1 { font-size: clamp(68px, 15vw, 88px); }
