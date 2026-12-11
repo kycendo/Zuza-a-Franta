@@ -29,7 +29,7 @@ em { font-weight: 400; }
 .header-link { border-bottom: 1px solid #a6a87c; padding-bottom: 8px; }
 .header-link span { margin-left: 12px; }
 
-.hero { width: min(1380px, 94%); min-height: 650px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; background: var(--olive-deep); }
+.hero { width: min(1380px, 94%); min-height: 650px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; background: var(--olive); }
 .hero-image { min-height: 650px; overflow: hidden; }
 .hero-image img { height: 100%; object-fit: cover; object-position: center; }
 .hero-copy { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 70px 30px; color: var(--cream); text-align: center; }
